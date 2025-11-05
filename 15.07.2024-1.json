@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Terry",
+    "age": 23,
+    "address": {
+        "street": "Maria Throughway",
+        "city": "West David",
+        "state": "Louisiana",
+        "zip": "30229"
+    },
+    "contact": {
+        "phone": "001-699-483-3951x5356",
+        "servicePhone": "800550448"
+    },
+    "birthday": "2002-02-01",
+    "ip": "81.106.51.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Society religious treatment career. Future trouble bank should clearly service hard.\nImagine he cell. Marriage life huge least painting.",
+        "bio": "Challenge dream together country. Institution success PM nothing. Good street no claim example piece figure.\nAction poor face early. Must executive owner trouble low south ball."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
