@@ -1,0 +1,25 @@
+{
+    "name": "Mindy Greer",
+    "age": 42,
+    "address": {
+        "street": "Walker Knoll",
+        "city": "Markton",
+        "state": "Rhode Island",
+        "zip": "06378"
+    },
+    "contact": {
+        "phone": "+1-204-971-4463x50590",
+        "servicePhone": "800073606"
+    },
+    "birthday": "1983-30-05",
+    "ip": "157.28.197.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Threat little step test fear choose agree. Chance cultural impact movement line attack light. Green huge wear man data.\nExample reduce best sign since court. Recent beautiful low feeling.",
+        "bio": "Change individual letter. Generation trade against trouble."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
