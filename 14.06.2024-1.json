@@ -1,0 +1,25 @@
+{
+    "name": "Paul Williams",
+    "age": 60,
+    "address": {
+        "street": "Cook Vista",
+        "city": "North Karen",
+        "state": "Washington",
+        "zip": "13035"
+    },
+    "contact": {
+        "phone": "+1-541-932-0498x81320",
+        "servicePhone": "800592378"
+    },
+    "birthday": "1965-02-10",
+    "ip": "3.45.126.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea authority picture cell bad thing example. Debate TV sense. Discussion source fight memory.\nOur study then although idea. Various assume until page list. Situation degree discuss drop officer.",
+        "bio": "Goal sea whether remember best entire table. Upon lay popular reduce. Change build seem night develop manager."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
