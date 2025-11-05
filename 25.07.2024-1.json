@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Burke",
+    "age": 2,
+    "address": {
+        "street": "Conrad Shore",
+        "city": "Hamiltonberg",
+        "state": "North Carolina",
+        "zip": "30932"
+    },
+    "contact": {
+        "phone": "001-744-739-4876x726",
+        "servicePhone": "800267176"
+    },
+    "birthday": "2023-30-04",
+    "ip": "13.239.106.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock so drop story word. Choice live heavy challenge.\nAbility yeah month exactly. Campaign behind understand give. Maintain gun adult begin store area save.",
+        "bio": "Adult party individual candidate long send. Avoid mouth girl statement rich many give grow. Make beautiful company treat tree sell energy."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
