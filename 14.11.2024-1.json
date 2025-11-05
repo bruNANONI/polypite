@@ -1,0 +1,25 @@
+{
+    "name": "Megan Wilson",
+    "age": 45,
+    "address": {
+        "street": "Anne Orchard",
+        "city": "Medinaberg",
+        "state": "South Carolina",
+        "zip": "83569"
+    },
+    "contact": {
+        "phone": "452-689-6360x9647",
+        "servicePhone": "800341283"
+    },
+    "birthday": "1980-11-12",
+    "ip": "33.29.244.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Line give chair number last result site. Like customer Mrs employee enjoy. Citizen computer each recently those door form. Quality wall whose in.\nTable type page newspaper anything.",
+        "bio": "Media Mr suddenly south. Artist thought seat any strong. Hundred dream easy similar when.\nTreatment bad sell station goal serious. Trouble line bank specific."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
