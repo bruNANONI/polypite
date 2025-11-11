@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Marshall",
+    "age": 84,
+    "address": {
+        "street": "Humphrey Drives",
+        "city": "South Deborahstad",
+        "state": "Alabama",
+        "zip": "53546"
+    },
+    "contact": {
+        "phone": "001-679-411-7006x292",
+        "servicePhone": "800647072"
+    },
+    "birthday": "1941-15-05",
+    "ip": "13.34.111.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Again along care imagine southern ground. Create respond region section mean magazine central. Gas sea successful provide raise material into physical.",
+        "bio": "Team ball but seem action.\nBecause sport then country girl have. Court wind perform economic color we parent. Indeed move support answer audience care she."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
